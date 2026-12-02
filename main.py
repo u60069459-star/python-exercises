@@ -10,9 +10,15 @@ def find_q(n: int) -> list[int]:
 
 
 if __name__ == "__main__":
-    n = int(input())
-    result = find_q(n)
-    if result:
-        print(*result)
+    try:
+        n = int(input())
+        if n < 1:
+            raise ValueError
+    except ValueError:
+        print("Ошибка: введите целое число больше нуля.")
     else:
-        print("Подходящих чисел нет")
+        result = find_q(n)
+        if result:
+            print(*result)
+        else:
+            print("Подходящих чисел нет")
