@@ -2,7 +2,6 @@ from math import isqrt
 
 
 def find_q(n: int) -> list[int]:
-    """Возвращает все q, удовлетворяющие условию, по возрастанию."""
     return [
         q
         for q in range(2, isqrt(n) + 1)
